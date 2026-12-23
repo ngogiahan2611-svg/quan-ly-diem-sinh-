@@ -73,4 +73,4 @@ st.pyplot(fig)
 
 # 6. Họ tên và MSSV chữ nhỏ ở cuối trang
 st.markdown("---")
-st.caption("Người thực hiện: [Ngô Gia Hân] - MSSV: []")
+st.caption("Người thực hiện: [Ngô Gia Hân] - MSSV: [045308004118]")
